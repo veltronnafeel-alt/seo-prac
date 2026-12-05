@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="implants-title">
+  <title id="implants-title">Educational diagram showing crown, abutment, and implant post layers</title>
+  <rect width="640" height="400" rx="20" fill="#F0FDFA"/>
+  <rect x="140" y="54" width="360" height="292" rx="18" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
+  <!-- Gum Tissue Base -->
+  <path d="M168 214 Q320 198 472 214 L472 318 L168 318 Z" fill="#CCFBF1"/>
+  <!-- Implant Post -->
+  <rect x="294" y="218" width="52" height="84" rx="10" fill="#0F766E"/>
+  <line x1="296" y1="238" x2="344" y2="244" stroke="#99F6E4" stroke-width="4"/>
+  <line x1="296" y1="258" x2="344" y2="264" stroke="#99F6E4" stroke-width="4"/>
+  <line x1="296" y1="278" x2="344" y2="284" stroke="#99F6E4" stroke-width="4"/>
+  <!-- Abutment -->
+  <path d="M298 186 L342 186 L334 218 L306 218 Z" fill="#14B8A6"/>
+  <!-- Crown -->
+  <path d="M320 92 C366 92 384 120 378 164 C374 186 356 194 320 194 C284 194 266 186 262 164 C256 120 274 92 320 92 Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="5"/>
+</svg>

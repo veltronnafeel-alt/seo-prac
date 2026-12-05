@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Clean preventive dental care illustration in white and teal</title>
+  <rect width="800" height="520" rx="24" fill="#F0FDFA"/>
+  <circle cx="635" cy="115" r="78" fill="#CCFBF1"/>
+  <circle cx="155" cy="405" r="64" fill="#CCFBF1"/>
+  <rect x="115" y="76" width="570" height="368" rx="24" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
+  <!-- Stylized Tooth Centerpiece -->
+  <path d="M400 142 C455 142 496 178 492 232 C489 272 472 304 462 352 C456 378 434 388 421 364 C412 346 408 322 400 322 C392 322 388 346 379 364 C366 388 344 378 338 352 C328 304 311 272 308 232 C304 178 345 142 400 142 Z" fill="#F0FDFA" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Gentle Smile Curve -->
+  <path d="M366 238 Q400 264 434 238" fill="none" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sparkles -->
+  <path d="M535 162 L542 182 L562 189 L542 196 L535 216 L528 196 L508 189 L528 182 Z" fill="#0D9488"/>
+  <path d="M262 175 L267 188 L280 193 L267 198 L262 211 L257 198 L244 193 L257 188 Z" fill="#14B8A6"/>
+  <!-- Medical Cross Badge -->
+  <circle cx="566" cy="336" r="46" fill="#0F766E"/>
+  <rect x="558" y="312" width="16" height="48" rx="4" fill="#FFFFFF"/>
+  <rect x="542" y="328" width="48" height="16" rx="4" fill="#FFFFFF"/>
+  <!-- Decorative Info Lines -->
+  <rect x="166" y="298" width="110" height="12" rx="6" fill="#CCFBF1"/>
+  <rect x="166" y="324" width="84" height="12" rx="6" fill="#99F6E4"/>
+  <rect x="166" y="350" width="98" height="12" rx="6" fill="#CCFBF1"/>
+</svg>

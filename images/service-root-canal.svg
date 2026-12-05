@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="rct-title">
+  <title id="rct-title">Simplified tooth anatomy diagram showing root canal protection</title>
+  <rect width="640" height="400" rx="20" fill="#F0FDFA"/>
+  <rect x="130" y="52" width="380" height="296" rx="18" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
+  <!-- Outer Tooth -->
+  <path d="M320 88 C372 88 408 122 404 172 C400 210 385 245 375 298 C370 322 350 328 340 306 C332 288 327 255 320 255 C313 255 308 288 300 306 C290 328 270 322 265 298 C255 245 240 210 236 172 C232 122 268 88 320 88 Z" fill="#F0FDFA" stroke="#0F766E" stroke-width="5"/>
+  <!-- Sealed Pulp Chamber & Canals -->
+  <path d="M320 144 C340 144 352 162 349 186 C346 212 356 266 355 292" fill="none" stroke="#0D9488" stroke-width="10" stroke-linecap="round"/>
+  <path d="M320 144 C300 144 288 162 291 186 C294 212 284 266 285 292" fill="none" stroke="#0D9488" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="320" cy="166" rx="24" ry="22" fill="#CCFBF1" stroke="#0F766E" stroke-width="4"/>
+  <!-- Protective Crown Line -->
+  <path d="M254 148 Q320 124 386 148" fill="none" stroke="#115E59" stroke-width="4" stroke-dasharray="8 6"/>
+</svg>

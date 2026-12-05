@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nafeel0403.github.io/seo-prac/sitemap.xml

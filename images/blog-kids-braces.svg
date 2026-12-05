@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="blog3-title">
+  <title id="blog3-title">Children dental growth milestones and early orthodontic checkup graphic</title>
+  <rect width="640" height="400" rx="20" fill="#F0FDFA"/>
+  <rect x="96" y="76" width="448" height="248" rx="18" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
+  <!-- Progress Line -->
+  <line x1="164" y1="200" x2="476" y2="200" stroke="#99F6E4" stroke-width="8" stroke-linecap="round"/>
+  <!-- Milestone 1 -->
+  <circle cx="176" cy="200" r="34" fill="#CCFBF1" stroke="#0F766E" stroke-width="4"/>
+  <circle cx="176" cy="200" r="12" fill="#0F766E"/>
+  <rect x="136" y="256" width="80" height="12" rx="6" fill="#CBD5E1"/>
+  <!-- Milestone 2 -->
+  <circle cx="320" cy="200" r="38" fill="#0F766E"/>
+  <path d="M306 200 L316 210 L336 190" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="275" y="256" width="90" height="12" rx="6" fill="#0D9488"/>
+  <!-- Milestone 3 -->
+  <circle cx="464" cy="200" r="34" fill="#CCFBF1" stroke="#0F766E" stroke-width="4"/>
+  <path d="M464 182 L469 194 L482 195 L472 204 L475 217 L464 210 L453 217 L456 204 L446 195 L459 194 Z" fill="#0F766E"/>
+  <rect x="424" y="256" width="80" height="12" rx="6" fill="#CBD5E1"/>
+</svg>

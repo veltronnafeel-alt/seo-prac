@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="kids-title">
+  <title id="kids-title">Friendly preventive dental care illustration for children</title>
+  <rect width="640" height="400" rx="20" fill="#F0FDFA"/>
+  <circle cx="320" cy="200" r="134" fill="#CCFBF1"/>
+  <!-- Smiling Tooth -->
+  <path d="M320 112 C364 112 392 142 389 184 C386 216 374 242 365 278 C360 298 343 304 334 286 C327 273 324 254 320 254 C316 254 313 273 306 286 C297 304 280 298 275 278 C266 242 254 216 251 184 C248 142 276 112 320 112 Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+  <circle cx="298" cy="176" r="5" fill="#0F766E"/>
+  <circle cx="342" cy="176" r="5" fill="#0F766E"/>
+  <path d="M298 200 Q320 220 342 200" fill="none" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stars -->
+  <path d="M188 124 L195 142 L214 144 L199 156 L204 175 L188 164 L172 175 L177 156 L162 144 L181 142 Z" fill="#0D9488"/>
+  <path d="M456 226 L461 239 L475 241 L465 250 L468 264 L456 256 L444 264 L447 250 L437 241 L451 239 Z" fill="#14B8A6"/>
+</svg>

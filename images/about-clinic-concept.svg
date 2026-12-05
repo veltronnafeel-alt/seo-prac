@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="about-title">
+  <title id="about-title">Patient-friendly educational dental practice concept diagram</title>
+  <rect width="800" height="520" rx="24" fill="#F0FDFA"/>
+  <rect x="88" y="74" width="624" height="372" rx="20" fill="#FFFFFF" stroke="#99F6E4" stroke-width="3"/>
+  <!-- Left Checklist Card -->
+  <rect x="130" y="122" width="248" height="276" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="170" cy="176" r="14" fill="#0F766E"/>
+  <path d="M163 176 L168 181 L178 171" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="169" width="144" height="14" rx="7" fill="#CBD5E1"/>
+  <circle cx="170" cy="236" r="14" fill="#0F766E"/>
+  <path d="M163 236 L168 241 L178 231" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="229" width="128" height="14" rx="7" fill="#CBD5E1"/>
+  <circle cx="170" cy="296" r="14" fill="#0F766E"/>
+  <path d="M163 296 L168 301 L178 291" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="289" width="138" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="156" y="344" width="194" height="22" rx="11" fill="#CCFBF1"/>
+  <!-- Right Clinic Concept -->
+  <circle cx="545" cy="240" r="96" fill="#CCFBF1"/>
+  <path d="M545 156 C588 156 616 184 613 224 C610 256 598 282 590 318 C585 338 568 344 558 325 C551 312 549 294 545 294 C541 294 539 312 532 325 C522 344 505 338 500 318 C492 282 480 256 477 224 C474 184 502 156 545 156 Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="5"/>
+  <rect x="537" y="198" width="16" height="44" rx="4" fill="#0F766E"/>
+  <rect x="523" y="212" width="44" height="16" rx="4" fill="#0F766E"/>
+</svg>
